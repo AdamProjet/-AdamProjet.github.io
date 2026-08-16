@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio professionnel d'Adam — Consultant Business Intelligence & Data Analyst. SQL, Power BI, Python, Machine Learning, RGPD." />
+  <meta name="author" content="Adam GH" />
+  <title>Adam GH — Consultant BI & Data Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>" />
+</head>
+<body>
+  <!-- Ambient background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#hero" class="nav__logo" aria-label="Accueil">
+        <span class="nav__logo-mark">AG</span>
+        <span class="nav__logo-text">Adam GH</span>
+      </a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about" class="nav__link">À propos</a></li>
+        <li><a href="#skills" class="nav__link">Compétences</a></li>
+        <li><a href="#projects" class="nav__link">Projets</a></li>
+        <li><a href="#approach" class="nav__link">Approche</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__badge">
+            <span class="hero__badge-dot"></span>
+            Disponible pour missions & CDI
+          </p>
+          <h1 class="hero__title">
+            Consultant
+            <span class="hero__title-accent">Business Intelligence</span>
+            &amp; Data Analyst
+          </h1>
+          <p class="hero__lead">
+            J’accompagne les décideurs dans la transformation de leurs données complexes
+            en <strong>stratégies d’entreprise actionnables</strong>, fiables et pérennes.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              Voir mes projets
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--ghost">Me contacter</a>
+          </div>
+          <div class="hero__stats">
+            <div class="stat">
+              <span class="stat__value">8</span>
+              <span class="stat__label">Projets livrés</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value">4</span>
+              <span class="stat__label">Domaines d’expertise</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value">100%</span>
+              <span class="stat__label">Focus impact métier</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__portrait-wrap">
+            <img
+              src="assets/profile.jpg"
+              alt="Portrait professionnel d'Adam GH, Consultant BI & Data Analyst"
+              class="hero__portrait"
+              width="420"
+              height="420"
+            />
+            <div class="hero__portrait-ring" aria-hidden="true"></div>
+            <div class="hero__float hero__float--1">
+              <span class="hero__float-icon">📈</span>
+              <span>Power BI · DAX</span>
+            </div>
+            <div class="hero__float hero__float--2">
+              <span class="hero__float-icon">🐍</span>
+              <span>Python · SQL</span>
+            </div>
+            <div class="hero__float hero__float--3">
+              <span class="hero__float-icon">🛡️</span>
+              <span>RGPD · Gouvernance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Descendre">
+        <span>Scroll</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__eyebrow">Qui suis-je</p>
+          <h2 class="section__title">Du signal brut à la décision claire</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__card about__card--main reveal">
+            <h3>Consultant orienté business</h3>
+            <p>
+              Je ne me contente pas de produire des dashboards. Mon rôle est de
+              <strong>traduire les enjeux métier en solutions data</strong> :
+              nettoyage, modélisation, visualisation, machine learning et gouvernance.
+            </p>
+            <p>
+              En tant que consultant, l’adaptation continue aux nouvelles solutions est primordiale.
+              Je maintiens une veille active sur l’évolution des outils BI, l’IA appliquée à la data,
+              et le <strong>Green IT</strong>.
+            </p>
+          </div>
+          <div class="about__card reveal" style="--delay: 0.1s">
+            <div class="about__icon">🎯</div>
+            <h3>Objectif</h3>
+            <p>Transformer des données complexes en leviers stratégiques actionnables pour la direction.</p>
+          </div>
+          <div class="about__card reveal" style="--delay: 0.2s">
+            <div class="about__icon">🔭</div>
+            <h3>Veille</h3>
+            <p>BI moderne, IA appliquée, NLP métier, conformité RGPD et pratiques durables.</p>
+          </div>
+          <div class="about__card reveal" style="--delay: 0.3s">
+            <div class="about__icon">🤝</div>
+            <h3>Posture</h3>
+            <p>Pédagogie, autonomie des équipes métier, livrables reproductibles et documentés.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills — highlighted -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <p class="section__eyebrow">Stack & méthode</p>
+          <h2 class="section__title">Compétences techniques &amp; méthodologiques</h2>
+          <p class="section__subtitle">
+            Un spectre complet : du requêtage SQL à la stratégie PESTEL, en passant par le ML et la conformité.
+          </p>
+        </div>
+
+        <div class="skills__grid">
+          <article class="skill-card skill-card--featured reveal">
+            <div class="skill-card__top">
+              <div class="skill-card__icon skill-card__icon--bi">📊</div>
+              <span class="skill-card__tag">Cœur de métier</span>
+            </div>
+            <h3 class="skill-card__title">Business Intelligence & Dataviz</h3>
+            <ul class="skill-card__list">
+              <li>
+                <span class="skill-pill">Microsoft Power BI</span>
+                <span class="skill-detail">Power Query · DAX · Q&A NLP</span>
+              </li>
+              <li>
+                <span class="skill-pill">Tableau Software</span>
+                <span class="skill-detail">Dashboards stratégiques</span>
+              </li>
+              <li>
+                <span class="skill-pill">Looker Studio</span>
+                <span class="skill-detail">Reporting accessible</span>
+              </li>
+            </ul>
+            <div class="skill-card__bar"><div class="skill-card__fill" style="--w: 95%"></div></div>
+          </article>
+
+          <article class="skill-card reveal" style="--delay: 0.08s">
+            <div class="skill-card__top">
+              <div class="skill-card__icon skill-card__icon--code">💻</div>
+            </div>
+            <h3 class="skill-card__title">Langages</h3>
+            <ul class="skill-card__list">
+              <li>
+                <span class="skill-pill">SQL</span>
+                <span class="skill-detail">Jointures · Agrégations · KPI</span>
+              </li>
+              <li>
+                <span class="skill-pill">Python</span>
+                <span class="skill-detail">Pandas · Nettoyage · Outliers</span>
+              </li>
+            </ul>
+            <div class="skill-card__bar"><div class="skill-card__fill" style="--w: 90%"></div></div>
+          </article>
+
+          <article class="skill-card reveal" style="--delay: 0.16s">
+            <div class="skill-card__top">
+              <div class="skill-card__icon skill-card__icon--ml">🤖</div>
+            </div>
+            <h3 class="skill-card__title">Machine Learning & IA</h3>
+            <ul class="skill-card__list">
+              <li>
+                <span class="skill-pill">K-Means</span>
+                <span class="skill-detail">Clustering non-supervisé</span>
+              </li>
+              <li>
+                <span class="skill-pill">One-Hot Encoding</span>
+                <span class="skill-detail">Préparation des features</span>
+              </li>
+              <li>
+                <span class="skill-pill">NLP</span>
+                <span class="skill-detail">Q&A Power BI · Synonymes métier</span>
+              </li>
+            </ul>
+            <div class="skill-card__bar"><div class="skill-card__fill" style="--w: 82%"></div></div>
+          </article>
+
+          <article class="skill-card reveal" style="--delay: 0.24s">
+            <div class="skill-card__top">
+              <div class="skill-card__icon skill-card__icon--gov">🛡️</div>
+            </div>
+            <h3 class="skill-card__title">Gouvernance & Stratégie</h3>
+            <ul class="skill-card__list">
+              <li>
+                <span class="skill-pill">RGPD</span>
+                <span class="skill-detail">Désidentification · Conformité</span>
+              </li>
+              <li>
+                <span class="skill-pill">PESTEL / SWOT</span>
+                <span class="skill-detail">Études de marché</span>
+              </li>
+              <li>
+                <span class="skill-pill">Modèle en étoile</span>
+                <span class="skill-detail">Schéma dimensionnel BI</span>
+              </li>
+            </ul>
+            <div class="skill-card__bar"><div class="skill-card__fill" style="--w: 88%"></div></div>
+          </article>
+        </div>
+
+        <!-- Tech marquee -->
+        <div class="marquee reveal" aria-hidden="true">
+          <div class="marquee__track">
+            <span>SQL</span><span>Python</span><span>Pandas</span><span>Power BI</span><span>DAX</span>
+            <span>Power Query</span><span>Tableau</span><span>Looker Studio</span><span>K-Means</span>
+            <span>NLP</span><span>RGPD</span><span>PESTEL</span><span>Star Schema</span><span>NPS</span>
+            <span>SQL</span><span>Python</span><span>Pandas</span><span>Power BI</span><span>DAX</span>
+            <span>Power Query</span><span>Tableau</span><span>Looker Studio</span><span>K-Means</span>
+            <span>NLP</span><span>RGPD</span><span>PESTEL</span><span>Star Schema</span><span>NPS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__eyebrow">Réalisations</p>
+          <h2 class="section__title">Projets sélectionnés</h2>
+          <p class="section__subtitle">
+            Un spectre complet : structuration SQL, nettoyage, modélisation BI, intégration d’IA et respect RGPD.
+          </p>
+        </div>
+
+        <div class="projects__filters" role="tablist" aria-label="Filtrer les projets">
+          <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Tous</button>
+          <button class="filter-btn" data-filter="python" role="tab" aria-selected="false">Python & ML</button>
+          <button class="filter-btn" data-filter="bi" role="tab" aria-selected="false">BI & Dataviz</button>
+          <button class="filter-btn" data-filter="sql" role="tab" aria-selected="false">SQL</button>
+          <button class="filter-btn" data-filter="strategy" role="tab" aria-selected="false">Stratégie & RGPD</button>
+        </div>
+
+        <div class="projects__grid" id="projects-grid">
+          <!-- Python & ML -->
+          <article class="project-card reveal" data-category="python">
+            <div class="project-card__header">
+              <span class="project-card__cat">Python · Data Quality</span>
+              <span class="project-card__num">01</span>
+            </div>
+            <h3 class="project-card__title">Audit & Nettoyage — BottleNeck</h3>
+            <p class="project-card__desc">
+              Rapprochement ERP × boutique web à <strong>100&nbsp;%</strong> via Pandas :
+              détection d’outliers, méthodes statistiques, qualité des données.
+            </p>
+            <div class="project-card__tags">
+              <span>Python</span><span>Pandas</span><span>Outliers</span><span>Data Quality</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                class="project-card__link"
+                href="https://github.com/AdamProjet/portfolio-bi-data-analyst/tree/main/02_Audit_Nettoyage_Donnees_BottleNeck"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Voir le projet
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card--accent reveal" data-category="python" style="--delay: 0.08s">
+            <div class="project-card__header">
+              <span class="project-card__cat">Machine Learning</span>
+              <span class="project-card__num">02</span>
+            </div>
+            <h3 class="project-card__title">Prédiction Immobilière — Les Plus Beaux Logis</h3>
+            <p class="project-card__desc">
+              Clustering <strong>K-Means</strong> sur le prix/m² pour segmenter biens standards vs prestige.
+              Classification automatique de nouveaux biens anonymes.
+            </p>
+            <div class="project-card__tags">
+              <span>K-Means</span><span>One-Hot Encoding</span><span>Python</span><span>Immobilier</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                class="project-card__link"
+                href="https://github.com/AdamProjet/portfolio-bi-data-analyst/tree/main/04_Machine_Learning_Prediction_Immobiliere"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Voir le projet
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- BI -->
+          <article class="project-card reveal" data-category="bi" style="--delay: 0.12s">
+            <div class="project-card__header">
+              <span class="project-card__cat">BI · Rentabilité</span>
+              <span class="project-card__num">03</span>
+            </div>
+            <h3 class="project-card__title">Optimisation Ventes & Marge — BottleNeck</h3>
+            <p class="project-card__desc">
+              Dashboard stratégique et ROI promo (marge / coût). Preuve que les promos dynamisent le CA
+              en creux mais <strong>érodent la rentabilité</strong> long terme.
+            </p>
+            <div class="project-card__tags">
+              <span>Power BI</span><span>ROI</span><span>Marge</span><span>Dashboard</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                class="project-card__link"
+                href="https://github.com/AdamProjet/portfolio-bi-data-analyst/tree/main/01_Optimisation_Ventes_Marge_BottleNeck"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Voir le projet
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card--accent reveal" data-category="bi" style="--delay: 0.16s">
+            <div class="project-card__header">
+              <span class="project-card__cat">BI · NLP</span>
+              <span class="project-card__num">04</span>
+            </div>
+            <h3 class="project-card__title">Modélisation BI & NLP — Sanitoral</h3>
+            <p class="project-card__desc">
+              Schéma en étoile + clés composites (Power Query). Q&A NLP pour que les managers
+              interrogent le budget en langage naturel — <strong>autonomie 100&nbsp;%</strong>.
+            </p>
+            <div class="project-card__tags">
+              <span>Star Schema</span><span>Power Query</span><span>Q&A</span><span>NLP</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                class="project-card__link"
+                href="https://github.com/AdamProjet/portfolio-bi-data-analyst/tree/main/03_Modelisation_BI_NLP_Sanitoral"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Voir le projet
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- SQL -->
+          <article class="project-card reveal" data-category="sql" style="--delay: 0.08s">
+            <div class="project-card__header">
+              <span class="project-card__cat">SQL · Assurance</span>
+              <span class="project-card__num">05</span>
+            </div>
+            <h3 class="project-card__title">Analyse SQL — Assurance Habitation</h3>
+            <p class="project-card__desc">
+              <strong>12 requêtes SQL</strong> (filtres, agrégations, jointures géo) pour détecter
+              des incohérences de saisie et produire des KPI de sinistralité par région.
+            </p>
+            <div class="project-card__tags">
+              <span>SQL</span><span>COUNT / AVG</span><span>Jointures</span><span>KPI</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                class="project-card__link"
+                href="https://github.com/AdamProjet/portfolio-bi-data-analyst/tree/main/07_Analyse_SQL_Assurance_Habitation"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Voir le projet
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="sql" style="--delay: 0.12s">
+            <div class="project-card__header">
+              <span class="project-card__cat">SQL · CX</span>
+              <span class="project-card__num">06</span>
+            </div>
+            <h3 class="project-card__title">Satisfaction Client en Magasin</h3>
+            <p class="project-card__desc">
+              Enrichissement du modèle relationnel, calcul du <strong>NPS</strong> et identification
+              des zones géographiques sous-performantes.
+            </p>
+            <div class="project-card__tags">
+              <span>SQL</span><span>NPS</span><span>Modèle relationnel</span><span>Retail</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                class="project-card__link"
+                href="https://github.com/AdamProjet/portfolio-bi-data-analyst/tree/main/08_Analyse_SQL_Satisfaction_Client"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Voir le projet
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Strategy -->
+          <article class="project-card reveal" data-category="strategy" style="--delay: 0.16s">
+            <div class="project-card__header">
+              <span class="project-card__cat">Stratégie</span>
+              <span class="project-card__num">07</span>
+            </div>
+            <h3 class="project-card__title">Étude de Marché — Lancement Jeu Vidéo</h3>
+            <p class="project-card__desc">
+              Croisement quanti historique + veille quali via matrice <strong>PESTEL</strong>.
+              Recommandation stratégique pour un lancement AAA à horizon 2026.
+            </p>
+            <div class="project-card__tags">
+              <span>PESTEL</span><span>Étude de marché</span><span>Stratégie</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                class="project-card__link"
+                href="https://github.com/AdamProjet/portfolio-bi-data-analyst/tree/main/05_Strategie_Etude_Marche_Jeu_Video"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Voir le projet
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card--accent reveal" data-category="strategy" style="--delay: 0.2s">
+            <div class="project-card__header">
+              <span class="project-card__cat">Gouvernance · RGPD</span>
+              <span class="project-card__num">08</span>
+            </div>
+            <h3 class="project-card__title">Préparation RGPD CRM — Dev’Immediat</h3>
+            <p class="project-card__desc">
+              Extraction SQL + Power Query pour supprimer les identifiants directs.
+              Fichier CSV <strong>désidentifié et reproductible</strong> pour l’analyse commerciale.
+            </p>
+            <div class="project-card__tags">
+              <span>RGPD</span><span>SQL</span><span>Power Query</span><span>CRM</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                class="project-card__link"
+                href="https://github.com/AdamProjet/portfolio-bi-data-analyst/tree/main/06_Preparation_RGPD_Donnees_CRM"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Voir le projet
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects__cta reveal">
+          <a
+            href="https://github.com/AdamProjet/portfolio-bi-data-analyst"
+            class="btn btn--outline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.56 21.8 24 17.3 24 12 24 5.37 18.63 0 12 0z"/></svg>
+            Explorer le dépôt GitHub complet
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Approach -->
+    <section class="section approach" id="approach">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <p class="section__eyebrow">Méthode</p>
+          <h2 class="section__title">Comment j’interviens</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__step">01</span>
+            <div class="timeline__content">
+              <h3>Comprendre le besoin métier</h3>
+              <p>Clarifier les enjeux décideurs, les KPIs cibles et les contraintes (RGPD, outils, délais).</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal" style="--delay: 0.08s">
+            <span class="timeline__step">02</span>
+            <div class="timeline__content">
+              <h3>Qualité & structuration des données</h3>
+              <p>Audit, nettoyage, modélisation (étoile / relationnel) pour une base fiable et interrogeable.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal" style="--delay: 0.16s">
+            <span class="timeline__step">03</span>
+            <div class="timeline__content">
+              <h3>Analyse & restitution</h3>
+              <p>Dashboards, SQL, ML ou étude stratégique — toujours orientés action et pédagogie.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal" style="--delay: 0.24s">
+            <span class="timeline__step">04</span>
+            <div class="timeline__content">
+              <h3>Autonomie & pérennité</h3>
+              <p>Documentation, Q&A métier, livrables reproductibles pour que l’équipe continue sans dépendance.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__panel reveal">
+          <div class="contact__content">
+            <p class="section__eyebrow">Contact</p>
+            <h2 class="contact__title">Travaillons ensemble</h2>
+            <p class="contact__text">
+              Une mission BI, un audit data, un dashboard stratégique ou un accompagnement RGPD&nbsp;?
+              Échangeons autour de votre besoin.
+            </p>
+            <div class="contact__links">
+              <a href="mailto:daxam.gh@gmail.com" class="contact__item">
+                <span class="contact__item-icon">✉️</span>
+                <div>
+                  <span class="contact__item-label">Email</span>
+                  <span class="contact__item-value">daxam.gh@gmail.com</span>
+                </div>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/adam--gh"
+                class="contact__item"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact__item-icon">💼</span>
+                <div>
+                  <span class="contact__item-label">LinkedIn</span>
+                  <span class="contact__item-value">linkedin.com/in/adam--gh</span>
+                </div>
+              </a>
+              <a
+                href="https://github.com/AdamProjet/portfolio-bi-data-analyst"
+                class="contact__item"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact__item-icon">📦</span>
+                <div>
+                  <span class="contact__item-label">GitHub</span>
+                  <span class="contact__item-value">portfolio-bi-data-analyst</span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="contact__aside">
+            <div class="contact__quote">
+              <blockquote>
+                « Transformer des données complexes en stratégies d’entreprise actionnables, fiables et pérennes. »
+              </blockquote>
+              <cite>— Adam GH, Consultant BI & Data Analyst</cite>
+            </div>
+            <a href="mailto:daxam.gh@gmail.com" class="btn btn--primary btn--lg">
+              Envoyer un email
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© <span id="year"></span> Adam GH — Consultant Business Intelligence & Data Analyst</p>
+      <div class="footer__links">
+        <a href="https://github.com/AdamProjet/portfolio-bi-data-analyst" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/adam--gh" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:daxam.gh@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
